@@ -1,0 +1,34 @@
+{
+  "citations": [
+    "[techcrunch.com](https://techcrunch.com/2026/07/01/gemini-spark-googles-agentic-assistant-is-now-available-on-mac/)",
+    "[engadget.com](https://www.engadget.com/2206159/iphone-models-getting-new-siri-ai/)",
+    "[appleinsider.com](https://appleinsider.com/articles/26/07/03/siri-ai-is-finally-good-and-apple-is-going-to-with-the-ai-wars)",
+    "[techtimes.com](https://www.techtimes.com/articles/319681/20260704/agent-context-amnesia-has-fix-ctx-indexes-months-history-one-command.htm)",
+    "[techtimes.com](https://www.techtimes.com/articles/319505/20260702/safari-gives-ai-agents-live-browser-window-17-tools-no-apple-cloud.htm)",
+    "[finance.biggo.com](https://finance.biggo.com/news/openai-president-predicts-the-interface-will-disappear/)",
+    "[msn.com](https://www.msn.com/en-us/news/technology/google-launches-gemini-spark-ai-assistant-for-macos-users/ar-)"
+  ],
+  "design_plan": "rng(seed=42)->hero_media=video; AIDA=pass; hero_lines=3@1120px; bento_density=grid-auto-flow:dense verified; label_sweep=all competitors mentioned; button_contrast=black/white pills pass",
+  "generated_at": "2026-07-04T17:38:42.728142+00:00",
+  "headline": "Personal AI Agent Market Brief",
+  "site_brief": {
+    "audience": "buyers and builders tracking personal AI agents",
+    "goal": "Create a frequently refreshed editorial blog homepage with a lead analysis, short posts, source cards, and a clear Super perspective on why computer-use caching makes repeated agent work cheaper and better.",
+    "kind": "blog",
+    "queries": [
+      "personal AI agents",
+      "AI assistants",
+      "computer use AI agent",
+      "browser automation agent",
+      "ChatGPT agent",
+      "Gemini AI assistant",
+      "Grok AI assistant",
+      "Siri AI assistant",
+      "Folk CRM AI",
+      "Orchids AI agent"
+    ],
+    "slug": "personal-ai-agent-news",
+    "title": "Personal AI Agent Market Brief"
+  },
+  "summary": "A continuously refreshed editorial brief for buyers and builders tracking personal AI agents \u2014 with evidence-backed analysis of Siri, ChatGPT, Gemini, Grok, Folk, Orchids, and why Super\u2019s computer-use cache makes repeated agent workflows sharper and cheaper."
+}
